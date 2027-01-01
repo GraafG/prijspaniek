@@ -12,6 +12,18 @@
 "href": "https://www.action.com/nl-nl/p/3003442/tcx-afplaktape/"
 },
 {
+"code": "3224755",
+"name": "Werckmann oplaadbare werklamp",
+"desc": "600 lumen",
+"brand": "Werckmann",
+"cat": "Verlichting",
+"price": 9.95,
+"original": null,
+"isDeal": false,
+"image": "https://asset.action.com/image/upload/3224755_8718964294978-110_03_i8r9iz",
+"href": "https://www.action.com/nl-nl/p/3224755/werckmann-oplaadbare-werklamp/"
+},
+{
 "code": "3221618",
 "name": "Werckmann precisie schroevendraaierset",
 "desc": "10-delig",
@@ -132,18 +144,6 @@
 "href": "https://www.action.com/nl-nl/p/3225745/werckmann-gereedschapsriem-met-vakken/"
 },
 {
-"code": "3225743",
-"name": "Werckmann adventskalender",
-"desc": "24-delig",
-"brand": "Werckmann",
-"cat": "Gereedschap",
-"price": 12.96,
-"original": null,
-"isDeal": false,
-"image": "https://asset.action.com/image/upload/3225743_8718964303816-110_01_jllmpa",
-"href": "https://www.action.com/nl-nl/p/3225743/werckmann-adventskalender/"
-},
-{
 "code": "3225729",
 "name": "LSC Smart Connect solar camera",
 "desc": "2K",
@@ -244,7 +244,7 @@
 "name": "Werckmann werklamp",
 "desc": "4000 lumen",
 "brand": "Werckmann",
-"cat": "Verlichting",
+"cat": "Gereedschap",
 "price": 9.99,
 "original": null,
 "isDeal": false,
@@ -684,6 +684,18 @@
 "href": "https://www.action.com/nl-nl/p/3208567/kinder-schoko-bons-white/"
 },
 {
+"code": "2581853",
+"name": "KitKat Easter Break",
+"desc": "3 stuks",
+"brand": "Nestlé",
+"cat": "Chocolade",
+"price": 1.99,
+"original": null,
+"isDeal": false,
+"image": "https://asset.action.com/image/upload/2581853_8000300401707-111_01_wsfn6b",
+"href": "https://www.action.com/nl-nl/p/2581853/kitkat-easter-break/"
+},
+{
 "code": "3231297",
 "name": "Maltesers Teasers chocoladepaasei",
 "desc": "155 gram",
@@ -826,18 +838,6 @@
 "isDeal": false,
 "image": "https://asset.action.com/image/upload/3227813_5900951311123-111_01_qefdos",
 "href": "https://www.action.com/nl-nl/p/3227813/snickers/"
-},
-{
-"code": "3227578",
-"name": "Bubble melkchocolade",
-"desc": "75 gram",
-"brand": "",
-"cat": "Chocolade",
-"price": 0.77,
-"original": null,
-"isDeal": false,
-"image": "https://asset.action.com/image/upload/3227578_8717677070138-111_01_vtplyx",
-"href": "https://www.action.com/nl-nl/p/3227578/bubble-melkchocolade/"
 },
 {
 "code": "3003353",
@@ -2304,18 +2304,6 @@
 "href": "https://www.action.com/nl-nl/p/3012448/ophanghaak/"
 },
 {
-"code": "4000174",
-"name": "Opbergmand",
-"desc": "22 x 15,5 x 14 cm | diverse kleuren",
-"brand": "",
-"cat": "Opbergen",
-"price": 1.79,
-"original": null,
-"isDeal": false,
-"image": "https://asset.action.com/image/upload/4000174_8718964299836-111_01_uxlp5y",
-"href": "https://www.action.com/nl-nl/p/4000174/opbergmand/"
-},
-{
 "code": "4000132",
 "name": "Opbergmand",
 "desc": "28 x 18 x 12 cm | diverse kleuren",
@@ -2542,6 +2530,18 @@
 "isDeal": false,
 "image": "https://asset.action.com/image/upload/3224484_5715079183305-110_01_rdxzxv",
 "href": "https://www.action.com/nl-nl/p/3224484/plast1-opbergbox-met-deksel/"
+},
+{
+"code": "3223467",
+"name": "Transparante opberglade",
+"desc": "27 x 18 x 5 cm",
+"brand": "",
+"cat": "Opbergen",
+"price": 3.99,
+"original": null,
+"isDeal": false,
+"image": "https://asset.action.com/image/upload/3223467_8718964280223-111_01_fsnnek",
+"href": "https://www.action.com/nl-nl/p/3223467/transparante-opberglade/"
 },
 {
 "code": "3227340",
@@ -3036,6 +3036,18 @@
 "href": "https://www.action.com/nl-nl/p/3224788/mini-matters-speelgoedkeuken/"
 },
 {
+"code": "3224614",
+"name": "Oh My! Kawaii mysterieuze ketel",
+"desc": "Diverse varianten",
+"brand": "",
+"cat": "Speelgoed",
+"price": 2.99,
+"original": null,
+"isDeal": false,
+"image": "https://asset.action.com/image/upload/3224614_8721345305590-111_01_azq9kn",
+"href": "https://www.action.com/nl-nl/p/3224614/oh-my-kawaii-mysterieuze-ketel/"
+},
+{
 "code": "3223683",
 "name": "Mattel UNO mini reisspel sleuterhanger",
 "desc": "2+ spelers",
@@ -3108,18 +3120,6 @@
 "href": "https://www.action.com/nl-nl/p/3205902/magnetisch-tekenbord/"
 },
 {
-"code": "3202914",
-"name": "Pasen kleur- en spelletjesboek",
-"desc": "Diverse varianten",
-"brand": "",
-"cat": "Speelgoed",
-"price": 1.69,
-"original": null,
-"isDeal": false,
-"image": "https://asset.action.com/image/upload/3202914_8711851888298-110_01_vp6mla",
-"href": "https://www.action.com/nl-nl/p/3202914/pasen-kleur-en-spelletjesboek/"
-},
-{
 "code": "3224901",
 "name": "Kunst vetplant in sierpot",
 "desc": "Ø 16 x 20 cm | diverse varianten",
@@ -3178,6 +3178,18 @@
 "isDeal": false,
 "image": "https://asset.action.com/image/upload/3228700_8720194135860-111_01_ofpvlw",
 "href": "https://www.action.com/nl-nl/p/3228700/teckel-beeld/"
+},
+{
+"code": "3228516",
+"name": "Kunstmagnolia op steel",
+"desc": "73 cm | diverse kleuren",
+"brand": "",
+"cat": "Wonen",
+"price": 1.99,
+"original": null,
+"isDeal": false,
+"image": "https://asset.action.com/image/upload/3228516_8721349908711-110_01_lp2l2e",
+"href": "https://www.action.com/nl-nl/p/3228516/kunstmagnolia-op-steel/"
 },
 {
 "code": "3228499",
@@ -3394,18 +3406,6 @@
 "isDeal": false,
 "image": "https://asset.action.com/image/upload/3222002_8720194135761-111_01_rheiti",
 "href": "https://www.action.com/nl-nl/p/3222002/paashaas-met-bloemen/"
-},
-{
-"code": "3221784",
-"name": "Druifhyacint",
-"desc": "26 cm | diverse kleuren",
-"brand": "",
-"cat": "Wonen",
-"price": 1.99,
-"original": null,
-"isDeal": false,
-"image": "https://asset.action.com/image/upload/3221784_8720987556612-111_01_exhgkd",
-"href": "https://www.action.com/nl-nl/p/3221784/druifhyacint/"
 },
 {
 "code": "4000182",
@@ -4632,6 +4632,18 @@
 "href": "https://www.action.com/nl-nl/p/3222946/sologic-6-in-1-laad-en-datakabel/"
 },
 {
+"code": "3222531",
+"name": "Re-load 2-poorts wandlader GaN³ Pro",
+"desc": "45 watt | diverse kleuren",
+"brand": "Re-load",
+"cat": "Multimedia",
+"price": 4.99,
+"original": null,
+"isDeal": false,
+"image": "https://asset.action.com/image/upload/3222531_8711332491405-110_01_sfm9oh",
+"href": "https://www.action.com/nl-nl/p/3222531/re-load-2-poorts-wandlader-gan-pro/"
+},
+{
 "code": "3229402",
 "name": "Playstation 5 game",
 "desc": "Diverse varianten",
@@ -4774,18 +4786,6 @@
 "isDeal": false,
 "image": "https://asset.action.com/image/upload/3225982_4895229182646-111_01_thfbps",
 "href": "https://www.action.com/nl-nl/p/3225982/philips-batterijen-aaa/"
-},
-{
-"code": "3225981",
-"name": "Philips batterijen AA",
-"desc": "10 stuks",
-"brand": "Philips",
-"cat": "Multimedia",
-"price": 2.49,
-"original": null,
-"isDeal": false,
-"image": "https://asset.action.com/image/upload/3225981_4895229182639-111_01_bsprfw",
-"href": "https://www.action.com/nl-nl/p/3225981/philips-batterijen-aa/"
 },
 {
 "code": "3223501",
